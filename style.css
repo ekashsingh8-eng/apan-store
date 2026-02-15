@@ -1,0 +1,367 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f5f5;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* Top Bar */
+.top-bar{
+    background:#000;
+    color:#fff;
+    text-align:center;
+    padding:8px 0;
+    font-size:14px;
+}
+
+/* Navbar */
+.navbar{
+    background:#fff;
+    padding:15px 0;
+    box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+.nav-container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-weight:700;
+}
+
+.logo span{
+    color:#ff3c78;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+.nav-links a:hover{
+    color:#ff3c78;
+}
+
+/* Hero */
+.hero{
+    height:60vh;
+    background:#eaeaea;
+    display:flex;
+    align-items:center;
+}
+
+.hero-text h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.hero-text button{
+    padding:10px 25px;
+    border:none;
+    background:#000;
+    color:#fff;
+    cursor:pointer;
+}
+
+.hero-text button:hover{
+    background:#ff3c78;
+}
+
+/* Products */
+.products-section{
+    padding:60px 0;
+}
+
+.section-title{
+    margin-bottom:30px;
+}
+
+/* Daraz Style Grid */
+.product-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:20px;
+}
+
+.product-card{
+    background:#fff;
+    border-radius:8px;
+    overflow:hidden;
+    transition:0.3s;
+    box-shadow:0 2px 8px rgba(0,0,0,0.05);
+}
+
+.product-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+
+.product-img{
+    position:relative;
+    height:250px;
+}
+
+.product-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.discount{
+    position:absolute;
+    top:10px;
+    left:10px;
+    background:#ff3c78;
+    color:#fff;
+    padding:4px 8px;
+    font-size:12px;
+    border-radius:4px;
+}
+
+.product-info{
+    padding:15px;
+}
+
+.product-info h4{
+    font-size:14px;
+    margin-bottom:8px;
+}
+
+.price-box{
+    margin-bottom:8px;
+}
+
+.new-price{
+    color:#ff3c78;
+    font-size:18px;
+    font-weight:700;
+    margin-right:8px;
+}
+
+.old-price{
+    text-decoration:line-through;
+    color:#aaa;
+    font-size:14px;
+}
+
+.rating{
+    font-size:13px;
+    color:#f5a623;
+    margin-bottom:10px;
+}
+
+.cart-btn{
+    width:100%;
+    padding:8px;
+    border:none;
+    background:#000;
+    color:#fff;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+.cart-btn:hover{
+    background:#ff3c78;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .hero-text h1{
+        font-size:28px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+}
+.red-text {
+    color: #ff3c78; /* Pure red */
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Desktop par 3 items */
+    gap: 25px;
+    margin-top: 40px;
+}
+/* Navbar Flex */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    gap: 20px;
+}
+
+/* Logo Image + Text Overlay */
+.logo {
+    position: relative;
+    display: inline-block;
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+.logo-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 24px;
+    font-weight: 700;
+    color: #000; /* Store color */
+    pointer-events: none; /* click passes to image */
+}
+
+.logo-text .red-text {
+    color: red; /* Apan in red */
+}
+
+/* Menu Links */
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.nav-links a:hover {
+    color: #ff3c78; /* primary hover color */
+}
+
+/* Navbar Icons */
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Search Container */
+.search-container {
+    position: relative;
+}
+.search-container .search-input {
+    position: absolute;
+    top: -5px;
+    right: 0;
+    width: 0;
+    opacity: 0;
+    padding: 8px 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    transition: width 0.3s ease, opacity 0.3s ease;
+}
+.search-container.active .search-input {
+    width: 180px;
+    opacity: 1;
+}
+
+/* Search Icon */
+.search-container .search-btn {
+    cursor: pointer;
+    font-size: 20px;
+    color: #000;
+}
+.search-container .search-btn:hover {
+    color: #ff3c78;
+}
+
+/* Login Button */
+.login-btn {
+    background: #ff3c78;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.login-btn:hover {
+    background: #e0356a;
+}
+
+/* Cart Icon */
+.nav-icons a i {
+    font-size: 22px;
+    color: #000;
+}
+.nav-icons a:hover i {
+    color: #ff3c78;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* Mobile menu handled separately if needed */
+    }
+}
+/* Navbar container */
+.navbar {
+    background-color: #6a0dad; /* dark purple */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo text */
+.logo-text {
+    color: #fff; /* White text over purple */
+}
+
+.logo-text .red-text {
+    color: #f4bd3c; /* Apan in pink/red for contrast */
+}
+
+/* Menu Links */
+.nav-links a {
+    color: #fff; /* White links on purple */
+}
+.nav-links a:hover {
+    color: #ff3c78; /* Hover pink */
+}
+
+/* Navbar Icons */
+.nav-icons a i,
+.search-container .search-btn {
+    color: #fff; /* white icons */
+}
+.nav-icons a:hover i,
+.search-container .search-btn:hover {
+    color: #de25b6; /* hover pink */
+}
+
+/* Login Button */
+.login-btn {
+    background: #de25b6; /* pink */
+    color: #fff;
+}
+.login-btn:hover {
+    background: #de25b6; /* darker pink hover */
+}
